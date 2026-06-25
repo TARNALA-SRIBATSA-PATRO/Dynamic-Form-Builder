@@ -1,0 +1,21 @@
+# Maven build 
+target/
+
+
+
+
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+*.class
+
+# Spring Boot
+*.jar
+*.war
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
